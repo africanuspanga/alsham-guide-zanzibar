@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { pageAlternates } from "@/lib/seo";
-import { getLocale, getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import HeroSection from "@/components/sections/HeroSection";
 import TourCardServer from "@/components/ui/TourCardServer";
 import { tours } from "@/lib/tours";
@@ -27,9 +27,14 @@ export async function generateMetadata({
   };
 }
 
-export default async function ExcursionPage() {
+export default async function ExcursionPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations("excursion");
-  const locale = await getLocale();
 
   return (
     <>

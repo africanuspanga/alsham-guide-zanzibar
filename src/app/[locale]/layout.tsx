@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { pageAlternates, SITE_URL } from "@/lib/seo";
 import { Geist } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages } from "next-intl/server";
+import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import Header from "@/components/layout/Header";
@@ -112,6 +112,12 @@ export async function generateMetadata({
   };
 }
 
+// Prerender every page for each locale at build time. Without this (and
+// setRequestLocale below) next-intl renders the whole site on every request.
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
 export default async function LocaleLayout({
   children,
   params,
@@ -125,6 +131,7 @@ export default async function LocaleLayout({
     notFound();
   }
 
+  setRequestLocale(locale);
   const messages = await getMessages();
 
   return (

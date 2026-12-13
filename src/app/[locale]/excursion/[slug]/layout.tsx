@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
-import { getTourBySlug } from "@/lib/tours";
+import { getTourBySlug, tours } from "@/lib/tours";
 import { pageAlternates } from "@/lib/seo";
+
+// The page is a client component, so its static params live here: every
+// excursion is prerendered (per locale) at build time.
+export function generateStaticParams() {
+  return tours.map((tour) => ({ slug: tour.slug }));
+}
 
 export async function generateMetadata({
   params,
