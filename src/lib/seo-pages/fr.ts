@@ -413,9 +413,9 @@ export const frSeoPages: SeoPage[] = [
     locale: "fr",
     alternate: { locale: "en", slug: "zanzibar-airport-transfer" },
     keyword: "transfert aéroport zanzibar",
-    metaTitle: "Transfert aéroport Zanzibar et taxi vers votre hôtel | dès 15 €",
+    metaTitle: "Transfert aéroport Zanzibar et taxi vers votre hôtel | Chauffeur privé",
     metaDescription:
-      "Transfert privé depuis l'aéroport ou le port de ferry de Zanzibar jusqu'à votre hôtel : Stone Town 15 €, Nungwi, Kendwa, Paje et Jambiani 35 €. Chauffeur local, panneau nominatif, 24h/24.",
+      "Transfert privé depuis l'aéroport ou le port de ferry de Zanzibar jusqu'à votre hôtel à Stone Town, Nungwi, Kendwa, Paje ou Jambiani. Chauffeur local, panneau nominatif, prix fixe annoncé à l'avance. Contactez-nous 24h/24 sur WhatsApp.",
     h1: "Transfert aéroport et taxi à Zanzibar",
     subtitle: "De l'aéroport ou du port de ferry jusqu'à votre hôtel, avec un chauffeur local qui vous attend.",
     heroImage: "/images/taxi-new-1.jpeg",
@@ -427,16 +427,16 @@ export const frSeoPages: SeoPage[] = [
     ],
     sections: [
       {
-        heading: "Tarifs des transferts depuis l'aéroport de Zanzibar",
-        paragraphs: ["Prix indicatifs par véhicule, aller simple. Le tarif exact est confirmé à la réservation."],
+        heading: "Transferts depuis l'aéroport vers toute l'île",
+        paragraphs: ["Nous vous conduisons de l'aéroport à n'importe quel hôtel de Zanzibar. Les prix sont par véhicule et fixés avant le départ : contactez-nous sur WhatsApp avec le nom de votre hôtel et nous vous envoyons le prix de votre trajet."],
         bullets: [
-          "Aéroport → Stone Town : 15 €",
-          "Aéroport → Nungwi : 35 €",
-          "Aéroport → Kendwa : 35 €",
-          "Aéroport → Paje : 35 €",
-          "Aéroport → Jambiani : 35 €",
+          "Aéroport → Stone Town",
+          "Aéroport → Nungwi",
+          "Aéroport → Kendwa",
+          "Aéroport → Paje",
+          "Aéroport → Jambiani",
         ],
-        link: { href: "/taxi-transfer", label: "Voir tous les tarifs et réserver" },
+        link: { href: "/taxi-transfer", label: "Réserver votre transfert" },
       },
       {
         heading: "Transfert depuis le port de ferry (arrivée de Dar es Salaam)",
@@ -451,13 +451,13 @@ export const frSeoPages: SeoPage[] = [
           "Vous partagez votre séjour entre Stone Town et la plage, ou entre le nord et le sud ? Nous vous conduisons aussi d'un hôtel à l'autre, avec un arrêt en route si vous le souhaitez.",
         ],
         bullets: [
-          "Stone Town → Nungwi : 35 €",
-          "Stone Town → Paje : 35 €",
-          "Stone Town → Kiwengwa : 35 €",
-          "Nungwi → Paje / Jambiani : 45 €",
-          "Nungwi → Kizimkazi : 50 €",
-          "Nungwi → Michamvi : 50 €",
-          "Nungwi → Makunduchi : 50 €",
+          "Stone Town → Nungwi",
+          "Stone Town → Paje",
+          "Stone Town → Kiwengwa",
+          "Nungwi → Paje / Jambiani",
+          "Nungwi → Kizimkazi",
+          "Nungwi → Michamvi",
+          "Nungwi → Makunduchi",
         ],
       },
       {
@@ -490,11 +490,11 @@ export const frSeoPages: SeoPage[] = [
     faqs: [
       {
         q: "Combien coûte un taxi de l'aéroport de Zanzibar à Stone Town ?",
-        a: "Notre transfert privé de l'aéroport à Stone Town coûte 15 € par véhicule, aller simple.",
+        a: "Les prix sont fixés par véhicule et annoncés avant le départ. Contactez-nous sur WhatsApp et nous vous envoyons le prix actuel de votre trajet.",
       },
       {
-        q: "Combien coûte un transfert de l'aéroport à Nungwi ou à Paje ?",
-        a: "Les transferts de l'aéroport vers Nungwi, Kendwa, Paje ou Jambiani coûtent 35 € par véhicule, aller simple.",
+        q: "Pouvez-vous nous conduire de l'aéroport à Nungwi ou à Paje ?",
+        a: "Oui, nous vous conduisons de l'aéroport à Nungwi, Kendwa, Paje, Jambiani ou toute autre plage. Envoyez-nous le nom de votre hôtel sur WhatsApp pour connaître le prix.",
       },
       {
         q: "Le prix est-il par personne ou par voiture ?",
@@ -519,9 +519,9 @@ export const frSeoPages: SeoPage[] = [
     locale: "fr",
     alternate: { locale: "en", slug: "zanzibar-car-rental" },
     keyword: "location voiture zanzibar",
-    metaTitle: "Location de voiture à Zanzibar dès 27 €/jour | Berline, 4x4, minibus",
+    metaTitle: "Location de voiture à Zanzibar | Berline, 4x4 SUV et minibus",
     metaDescription:
-      "Louez une voiture à Zanzibar auprès d'une agence locale : berline 30 €/jour, 4x4 SUV 27 €/jour, minibus 40 €/jour. Livraison à l'aéroport, permis local (10 €) organisé, réservation sur WhatsApp.",
+      "Louez une voiture à Zanzibar auprès d'une agence locale : berline, 4x4 SUV ou minibus jusqu'à 6 personnes. Livraison à l'aéroport ou à l'hôtel, permis local organisé. Contactez-nous sur WhatsApp pour les prix.",
     h1: "Location de voiture à Zanzibar",
     subtitle: "Explorez toute l'île à votre rythme, avec une voiture livrée là où vous êtes.",
     heroImage: "/images/taxi-transfer-1.jpeg",
@@ -533,12 +533,12 @@ export const frSeoPages: SeoPage[] = [
     ],
     sections: [
       {
-        heading: "Prix de la location de voiture à Zanzibar",
-        paragraphs: ["Tarifs par jour. Tous nos véhicules sont climatisés."],
+        heading: "Nos voitures de location",
+        paragraphs: ["Tous nos véhicules sont climatisés. Contactez-nous sur WhatsApp avec vos dates pour connaître le prix par jour."],
         bullets: [
-          "Comfort 4x4 SUV (jusqu'à 2 passagers, idéal pour les pistes) : 27 € par jour",
-          "Berline (jusqu'à 2 passagers, idéale pour les couples) : 30 € par jour",
-          "Minibus (jusqu'à 6 passagers, idéal pour les familles et groupes) : 40 € par jour",
+          "Comfort 4x4 SUV (jusqu'à 2 passagers, idéal pour les pistes)",
+          "Berline (jusqu'à 2 passagers, idéale pour les couples)",
+          "Minibus (jusqu'à 6 passagers, idéal pour les familles et groupes)",
         ],
         link: { href: "/car-rental", label: "Voir les véhicules et réserver" },
       },
@@ -547,7 +547,7 @@ export const frSeoPages: SeoPage[] = [
         bullets: [
           "Un permis de conduire valide",
           "Une pièce d'identité et votre passeport",
-          "Le permis de conduire local de Zanzibar : 10 €, nous vous aidons à l'obtenir",
+          "Le permis de conduire local de Zanzibar, que nous vous aidons à obtenir",
           "Un contrat de location signé avant le départ",
           "Une vérification du véhicule ensemble avant de partir (vous pouvez filmer)",
         ],
@@ -572,7 +572,7 @@ export const frSeoPages: SeoPage[] = [
       {
         heading: "Vous préférez ne pas conduire ? Prenez un transfert",
         paragraphs: [
-          "Si vous voulez seulement aller de l'aéroport à votre hôtel, un transfert privé est souvent plus simple : 15 € pour Stone Town et 35 € pour Nungwi, Kendwa, Paje ou Jambiani, avec un chauffeur local.",
+          "Si vous voulez seulement aller de l'aéroport à votre hôtel, un transfert privé avec un chauffeur local est souvent plus simple, vers Stone Town ou n'importe quelle plage de l'île.",
         ],
         link: { href: "/transfert-aeroport-zanzibar", label: "Lire notre guide des transferts aéroport" },
       },
@@ -587,11 +587,11 @@ export const frSeoPages: SeoPage[] = [
     faqs: [
       {
         q: "Combien coûte la location d'une voiture à Zanzibar ?",
-        a: "Nos locations commencent à 27 € par jour pour un Comfort 4x4 SUV, 30 € par jour pour une berline et 40 € par jour pour un minibus jusqu'à 6 personnes.",
+        a: "Cela dépend du véhicule (berline, Comfort 4x4 SUV ou minibus jusqu'à 6 personnes) et de la durée de location. Contactez-nous sur WhatsApp avec vos dates pour obtenir un prix.",
       },
       {
         q: "Faut-il un permis international pour conduire à Zanzibar ?",
-        a: "Il vous faut votre permis de conduire valide et un permis de conduire local de Zanzibar, qui coûte 10 €. Nous vous aidons à l'obtenir au moment de la location.",
+        a: "Il vous faut votre permis de conduire valide et un permis de conduire local de Zanzibar. Nous vous aidons à l'obtenir au moment de la location.",
       },
       {
         q: "Peut-on récupérer la voiture à l'aéroport de Zanzibar ?",

@@ -601,9 +601,9 @@ export const enSeoPages: SeoPage[] = [
     locale: "en",
     alternate: { locale: "fr", slug: "transfert-aeroport-zanzibar" },
     keyword: "zanzibar airport transfer",
-    metaTitle: "Zanzibar Airport Transfer & Taxi to Your Hotel | From €15",
+    metaTitle: "Zanzibar Airport Transfer & Taxi to Your Hotel | Private Driver",
     metaDescription:
-      "Private Zanzibar airport and ferry port transfers to your hotel: Stone Town €15, Nungwi, Kendwa, Paje and Jambiani €35. Local drivers, name sign, air-conditioned cars, 24/7 on WhatsApp.",
+      "Private Zanzibar airport and ferry port transfers to your hotel in Stone Town, Nungwi, Kendwa, Paje or Jambiani. Local drivers, name sign, air-conditioned cars, fixed price agreed in advance. Contact us 24/7 on WhatsApp.",
     h1: "Zanzibar Airport Transfer & Taxi Service",
     subtitle: "From the airport or the ferry port to your hotel, with a local driver waiting for you.",
     heroImage: "/images/taxi-new-1.jpeg",
@@ -615,18 +615,18 @@ export const enSeoPages: SeoPage[] = [
     ],
     sections: [
       {
-        heading: "Zanzibar airport transfer prices",
+        heading: "Airport transfers to every part of the island",
         paragraphs: [
-          "Indicative prices per vehicle, one way. Your exact fare is confirmed when you book.",
+          "We drive you from the airport to any hotel in Zanzibar. Prices are per vehicle and fixed before you travel: contact us on WhatsApp with your hotel and we will send you the price for your route.",
         ],
         bullets: [
-          "Airport → Stone Town: €15",
-          "Airport → Nungwi: €35",
-          "Airport → Kendwa: €35",
-          "Airport → Paje: €35",
-          "Airport → Jambiani: €35",
+          "Airport → Stone Town",
+          "Airport → Nungwi",
+          "Airport → Kendwa",
+          "Airport → Paje",
+          "Airport → Jambiani",
         ],
-        link: { href: "/taxi-transfer", label: "See all transfer prices and book" },
+        link: { href: "/taxi-transfer", label: "Book your transfer" },
       },
       {
         heading: "Ferry port transfers (from Dar es Salaam)",
@@ -641,13 +641,13 @@ export const enSeoPages: SeoPage[] = [
           "Splitting your stay between Stone Town and the beach, or between the north and the south? We also drive you from one hotel to the next, with a stop on the way if you like.",
         ],
         bullets: [
-          "Stone Town → Nungwi: €35",
-          "Stone Town → Paje: €35",
-          "Stone Town → Kiwengwa: €35",
-          "Nungwi → Paje / Jambiani: €45",
-          "Nungwi → Kizimkazi: €50",
-          "Nungwi → Michamvi: €50",
-          "Nungwi → Makunduchi: €50",
+          "Stone Town → Nungwi",
+          "Stone Town → Paje",
+          "Stone Town → Kiwengwa",
+          "Nungwi → Paje / Jambiani",
+          "Nungwi → Kizimkazi",
+          "Nungwi → Michamvi",
+          "Nungwi → Makunduchi",
         ],
       },
       {
@@ -680,11 +680,11 @@ export const enSeoPages: SeoPage[] = [
     faqs: [
       {
         q: "How much is a taxi from Zanzibar airport to Stone Town?",
-        a: "Our private transfer from the airport to Stone Town costs €15 per vehicle, one way.",
+        a: "Prices are fixed per vehicle and agreed before you travel. Contact us on WhatsApp and we will send you the current price for your route.",
       },
       {
-        q: "How much is a transfer from Zanzibar airport to Nungwi or Paje?",
-        a: "Transfers from the airport to Nungwi, Kendwa, Paje or Jambiani cost €35 per vehicle, one way.",
+        q: "Can you take me from Zanzibar airport to Nungwi or Paje?",
+        a: "Yes, we drive you from the airport to Nungwi, Kendwa, Paje, Jambiani or any other beach. Send us your hotel name on WhatsApp for the price.",
       },
       {
         q: "Is the price per person or per car?",
@@ -709,9 +709,9 @@ export const enSeoPages: SeoPage[] = [
     locale: "en",
     alternate: { locale: "fr", slug: "location-voiture-zanzibar" },
     keyword: "zanzibar car rental",
-    metaTitle: "Zanzibar Car Rental From €27/Day | Sedan, 4x4 SUV, Minibus",
+    metaTitle: "Zanzibar Car Rental | Sedan, 4x4 SUV & Minibus Hire",
     metaDescription:
-      "Rent a car in Zanzibar from a local agency: sedan €30/day, 4x4 SUV €27/day, minibus €40/day. Airport delivery, local driving permit (€10) arranged, booking on WhatsApp.",
+      "Rent a car in Zanzibar from a local agency: sedan, 4x4 SUV or minibus for up to 6 people. Airport and hotel delivery, local driving permit arranged. Contact us on WhatsApp for prices.",
     h1: "Zanzibar Car Rental",
     subtitle: "Explore the whole island at your own pace, with a car delivered to you.",
     heroImage: "/images/taxi-transfer-1.jpeg",
@@ -723,12 +723,12 @@ export const enSeoPages: SeoPage[] = [
     ],
     sections: [
       {
-        heading: "Car rental prices in Zanzibar",
-        paragraphs: ["Prices per day. All our vehicles are air-conditioned."],
+        heading: "Our rental cars",
+        paragraphs: ["All our vehicles are air-conditioned. Contact us on WhatsApp with your dates for the daily price."],
         bullets: [
-          "Comfort 4x4 SUV (up to 2 passengers, ideal for dirt roads): €27 per day",
-          "Sedan (up to 2 passengers, ideal for couples): €30 per day",
-          "Minibus (up to 6 passengers, ideal for families and groups): €40 per day",
+          "Comfort 4x4 SUV (up to 2 passengers, ideal for dirt roads)",
+          "Sedan (up to 2 passengers, ideal for couples)",
+          "Minibus (up to 6 passengers, ideal for families and groups)",
         ],
         link: { href: "/car-rental", label: "See the cars and book" },
       },
@@ -737,7 +737,7 @@ export const enSeoPages: SeoPage[] = [
         bullets: [
           "A valid driver's licence",
           "An ID document and your passport",
-          "A local Zanzibar driving permit: €10, we help you get it",
+          "A local Zanzibar driving permit, which we help you get",
           "A signed rental contract before you leave",
           "A check of the vehicle together before departure (you are welcome to film it)",
         ],
@@ -762,7 +762,7 @@ export const enSeoPages: SeoPage[] = [
       {
         heading: "Rather not drive? Take a transfer",
         paragraphs: [
-          "If you only need to get from the airport to your hotel, a private transfer is often simpler: €15 to Stone Town and €35 to Nungwi, Kendwa, Paje or Jambiani, with a local driver.",
+          "If you only need to get from the airport to your hotel, a private transfer with a local driver is often simpler, to Stone Town or any beach on the island.",
         ],
         link: { href: "/zanzibar-airport-transfer", label: "Read our airport transfer guide" },
       },
@@ -777,11 +777,11 @@ export const enSeoPages: SeoPage[] = [
     faqs: [
       {
         q: "How much does it cost to rent a car in Zanzibar?",
-        a: "Our rentals start at €27 per day for a Comfort 4x4 SUV, €30 per day for a sedan and €40 per day for a minibus for up to 6 people.",
+        a: "It depends on the vehicle (sedan, Comfort 4x4 SUV or minibus for up to 6 people) and the length of your rental. Contact us on WhatsApp with your dates for a price.",
       },
       {
         q: "Do I need an international driving permit in Zanzibar?",
-        a: "You need your valid driver's licence and a local Zanzibar driving permit, which costs €10. We help you get it when you rent the car.",
+        a: "You need your valid driver's licence and a local Zanzibar driving permit. We help you get it when you rent the car.",
       },
       {
         q: "Can I pick up the rental car at Zanzibar airport?",
