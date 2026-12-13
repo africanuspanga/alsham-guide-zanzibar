@@ -1,11 +1,14 @@
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { getSeoPagesForLocale } from "@/lib/seo-pages";
 import { Link } from "@/i18n/navigation";
 import OceanDivider from "@/components/ui/OceanDivider";
 
 export default function Footer() {
   const t = useTranslations("footer");
   const nav = useTranslations("nav");
+  const locale = useLocale();
+  const guides = getSeoPagesForLocale(locale);
 
   return (
     <footer>
@@ -55,6 +58,20 @@ export default function Footer() {
                 <li><Link href="/safari" className="hover:text-brand-gold transition-colors">{nav("safari")}</Link></li>
                 <li><Link href="/contact" className="hover:text-brand-gold transition-colors">{nav("contact")}</Link></li>
               </ul>
+              {guides.length > 0 && (
+                <>
+                  <h3 className="font-black text-white text-lg mt-8 mb-4">
+                    {locale === "fr" ? "Guides Zanzibar" : "Zanzibar guides"}
+                  </h3>
+                  <ul className="space-y-2 text-brand-sky text-sm">
+                    {guides.map((g) => (
+                      <li key={g.slug}>
+                        <Link href={`/${g.slug}`} className="hover:text-brand-gold transition-colors">{g.linkLabel}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
             </div>
 
             {/* Contact */}
